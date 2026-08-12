@@ -4,11 +4,13 @@
   # Moonhook V4
 
   [![C++20](https://img.shields.io/badge/language-C%2B%2B20-blue.svg)](https://en.cppreference.com/w/cpp/20)
-  [![Stars](https://img.shields.io/github/stars/U-235Consumer/MoonhookV4)](https://github.com/U-235Consumer/MoonhookV4/stargazers)
-  [![License](https://img.shields.io/github/license/U-235Consumer/MoonhookV4)](https://github.com/U-235Consumer/MoonhookV4/blob/main/LICENSE)
+  [![Stars](https://img.shields.io/github/stars/Seal-Softworks-2/MoonhookV4)](https://github.com/Seal-Softworks-2/MoonhookV4/stargazers)
+  [![License](https://img.shields.io/github/license/Seal-Softworks-2/MoonhookV4)](https://github.com/Seal-Softworks-2/MoonhookV4/blob/main/LICENSE)
 </div>
 
-Moonhook V4 is a complete rewrite of [Moonhook V3](https://github.com/U-235Consumer/MoonhookV3) in C++. It retains all of the original Discord utility and automation features while adding a **Luau plugin system** that lets you extend and add new options without touching the core codebase.
+Moonhook V4 is a complete rewrite of [Moonhook V3](https://github.com/Seal-Softworks-2/MoonhookV3) in C++. It retains all of the original Discord utility and automation features while adding a **Luau plugin system** that lets you extend and add new options without touching the core codebase.
+
+This is the new official Moonhook V4 repository. Our GitHub organization has been suspended, and all repositories were deleted with it.
 
 ## UI Preview
 
@@ -96,11 +98,11 @@ The compiled binary and `libcurl` DLL will be placed in the build output directo
 
 ## Usage
 
-1. Build the project (see above) or download `moonhookv4.exe` from the [GitHub Releases](https://github.com/U-235Consumer/MoonhookV4/releases/latest).
+1. Build the project (see above) or download `moonhookv4.exe` from the [GitHub Releases](https://github.com/Seal-Softworks-2/MoonhookV4).
 2. *(Optional)* Drop any `.lua` / `.luau` plugin files into a `Plugins/` folder next to the executable.
 3. Run the executable.
 4. Follow the on-screen prompts to select the Webhooks panel, Bots panel, or any loaded plugin options.
 
 ## Credits
-- **V4 Rewrite**: Jasper (@U-235Consumer) and Tobias(@Tobobb)
+- **V4 Rewrite**: Jasper (@U-238Consumer) and Tobias(@Tobobb)
 - **V1 and V2**: Tobias (@Tobobb)
